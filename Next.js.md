@@ -1,0 +1,3 @@
+- [Custom `<App>`](https://github.com/connect-foundation/2019-10/wiki/Custom-%60-App-%60)
+- [Custom `<Document>`](https://github.com/connect-foundation/2019-10/wiki/Custom-%60-Document-%60)
+- [Add Styled-components](https://github.com/connect-foundation/2019-10/wiki/Add-styled-components)
